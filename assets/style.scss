@@ -13,7 +13,7 @@ body {
     grid-template-areas: 
         "lateral contatos atual"
         "lateral contatos conversa";
-    grid-template-columns: 60px 25% auto;
+    grid-template-columns: 60px 30% auto;
     grid-template-rows: 70px auto;
 }
 .contatoheader {
@@ -52,6 +52,21 @@ body {
     grid-area: contatos;
     background-color: #f5f5f5;
     border-right: 1px solid #d9d9d9;
+    display: grid;
+    grid-template-rows: 15% 83%;
+    .filtrocontatos {
+        nav {
+            width: 100%;
+            display: flex;
+            padding: 10px;
+            h2{
+                margin-right: auto;
+            }
+            img{
+                margin: 15px;
+            }
+        }   
+    }
 }
 .teladeconversa {
     grid-area: conversa;
