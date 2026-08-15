@@ -1,3 +1,7 @@
+@charset "UTF-8";
+/* =========================================
+   SEU CÓDIGO ORIGINAL
+   ========================================= */
 * {
   margin: 0;
   padding: 0;
@@ -5,7 +9,8 @@
   text-decoration: none;
 }
 
-html, body {
+html,
+body {
   width: 100%;
   height: 100%;
 }
@@ -74,4 +79,269 @@ body {
 .teladeconversa {
   grid-area: conversa;
   background-color: #e5ddd5;
+}
+
+/* =========================================
+   DAQUI PARA BAIXO SÃO OS ACRÉSCIMOS
+   ========================================= */
+/* =========================================
+   CABEÇALHO DA CONVERSA
+   ========================================= */
+.contatoheader {
+  /* Coloca os elementos lado a lado */
+  display: flex;
+  align-items: center;
+  padding: 10px 30px;
+  gap: 15px;
+  /* Foto do contato */
+}
+.contatoheader > img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.contatoheader {
+  /* Nome e status */
+}
+.contatoheader section h2 {
+  font-size: 20px;
+  font-weight: 500;
+}
+.contatoheader section p {
+  font-size: 13px;
+  color: #777;
+  margin-top: 3px;
+}
+.contatoheader {
+  /* Ícones da direita */
+}
+.contatoheader nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  font-size: 22px;
+  color: #222;
+}
+
+/* =========================================
+   PESQUISA
+   ========================================= */
+.filtrocontatos {
+  padding: 10px 20px;
+  /* Título WhatsApp */
+}
+.filtrocontatos h2 {
+  color: #25a55f;
+  font-size: 23px;
+}
+.filtrocontatos {
+  /* Campo de pesquisa */
+}
+.filtrocontatos form input {
+  width: 100%;
+  height: 45px;
+  border: none;
+  border-radius: 25px;
+  background-color: #f0f0f0;
+  padding: 0 15px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* =========================================
+   FILTROS
+   ========================================= */
+.filtros {
+  display: flex !important;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 0 !important;
+}
+.filtros button {
+  border: none;
+  background-color: transparent;
+  padding: 8px 13px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.filtros {
+  /* Botão selecionado */
+}
+.filtros .selecionado {
+  background-color: #d7f8df;
+}
+
+/* =========================================
+   LISTA DE CONTATOS
+   ========================================= */
+.contatos {
+  overflow-y: auto;
+  padding-top: 5px;
+}
+
+/* =========================================
+   CADA CONTATO
+   ========================================= */
+.contato {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 10px 20px;
+  gap: 12px;
+  cursor: pointer;
+  min-height: 90px;
+  /* Efeito quando passar o mouse */
+}
+.contato:hover {
+  background-color: #f0f0f0;
+}
+.contato {
+  /* Foto */
+}
+.contato > img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.contato {
+  /* Nome e mensagem */
+}
+.contato section {
+  flex: 1;
+  min-width: 0;
+}
+.contato section h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.contato section p {
+  color: #777;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.contato {
+  /* Horário */
+}
+.contato > span {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: #25a55f;
+  font-size: 12px;
+}
+.contato {
+  /* Número de mensagens */
+}
+.contato > strong {
+  position: absolute;
+  right: 20px;
+  bottom: 12px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: #25a55f;
+  color: white;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================================
+   ÁREA DA CONVERSA
+   ========================================= */
+.teladeconversa {
+  /*
+     Aqui usamos GRID novamente.
+
+     A primeira parte fica para as mensagens.
+     A segunda para o campo de texto.
+  */
+  display: grid;
+  grid-template-rows: 1fr 70px;
+  min-width: 0;
+  background-color: #e5ddd5;
+  /* =====================================
+     MENSAGENS
+     ===================================== */
+}
+.teladeconversa .mensagens {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 25px 35px;
+  overflow-y: auto;
+  /* =================================
+     BALÃO
+     ================================= */
+}
+.teladeconversa .mensagens .mensagem {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  max-width: 70%;
+}
+.teladeconversa .mensagens .mensagem p {
+  font-size: 15px;
+  line-height: 20px;
+}
+.teladeconversa .mensagens .mensagem span {
+  font-size: 11px;
+  color: #666;
+  white-space: nowrap;
+}
+.teladeconversa .mensagens {
+  /* Mensagem enviada */
+}
+.teladeconversa .mensagens .enviada {
+  align-self: flex-end;
+  background-color: #d9fdd3;
+}
+.teladeconversa .mensagens {
+  /* Mensagem recebida */
+}
+.teladeconversa .mensagens .recebida {
+  align-self: flex-start;
+  background-color: white;
+}
+.teladeconversa {
+  /* =====================================
+     CAMPO DE MENSAGEM
+     ===================================== */
+}
+.teladeconversa .campo-mensagem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 20px;
+  background-color: #ededed;
+}
+.teladeconversa .campo-mensagem button {
+  border: none;
+  background: transparent;
+  font-size: 27px;
+  cursor: pointer;
+  color: #25a55f;
+}
+.teladeconversa .campo-mensagem input {
+  flex: 1;
+  height: 45px;
+  border: none;
+  border-radius: 25px;
+  padding: 0 20px;
+  font-size: 15px;
+  outline: none;
 }/*# sourceMappingURL=style.css.map */

@@ -1,51 +1,372 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./assets/style.css">
+    <script src="script.js" defer type="module"></script>
     <title>Projeto WhatsApp</title>
 </head>
+
 <body>
+
+    <!-- =========================================
+         CABEÇALHO DA CONVERSA
+         ========================================= -->
     <header class="contatoheader">
 
-    </header>
-    <aside class="asidelateral">
-        <nav>
-            <img src="./assets/icons/messages.svg" alt="">
-            <img src="./assets/icons/status.svg" alt="">
-            <img src="./assets/icons/newsletter.svg" alt="">
-            <img src="./assets/icons/community.svg" alt="">
-        </nav>
-        <nav>
-            <img src="./assets/icons/settings.svg" alt="">
-            <img class="profile-pic" src="./assets/imgs/Red_Ferrari_Roma.jpg" alt="">
-        </nav>
-    </aside>
-    <section class="todoscontatos">
-        <section class="filtrocontatos">
-            <nav>
-                <h2>WhatsApp</h2>
-                <img src="./assets/icons/new-chat.svg" alt="">
-                <img src="./assets/icons/more-settings.svg" alt="">
-            </nav>
-            <form action="">
-                <input type="text" placeholder="Pesquisar ou começar uma nova conversa">
-                <nav>
-                    <button>Tudo</button>
-                    <button>Não lidas</button>
-                    <button>Favoroitas</button>
-                    <button>Grupos</button>
-                </nav>
-            </form>
-            
+        <!-- Foto do contato -->
+        <img 
+            src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+            alt="Sarah Lee"
+        >
+
+        <!-- Nome e status -->
+        <section>
+            <h2>Sarah Lee</h2>
+            <p>online</p>
         </section>
+
+        <!-- Ícones do lado direito -->
+        <nav>
+            <span>▣</span>
+            <span>⌄</span>
+            <span>⋮</span>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================================
+         BARRA LATERAL
+         ========================================= -->
+    <aside class="asidelateral">
+
+        <nav>
+            <img src="./assets/icons/messages.svg" alt="Mensagens">
+
+            <img src="./assets/icons/status.svg" alt="Status">
+
+            <img src="./assets/icons/newsletter.svg" alt="Canais">
+
+            <img src="./assets/icons/community.svg" alt="Comunidades">
+        </nav>
+
+        <nav>
+            <img src="./assets/icons/settings.svg" alt="Configurações">
+
+            <img 
+                class="profile-pic" 
+                src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                alt="Perfil"
+            >
+        </nav>
+
+    </aside>
+
+
+    <!-- =========================================
+         LISTA DE CONTATOS
+         ========================================= -->
+    <section class="todoscontatos">
+
+        <!-- Filtros e pesquisa -->
+        <section class="filtrocontatos">
+
+            <nav>
+
+                <h2>WhatsApp</h2>
+
+                <img 
+                    src="./assets/icons/new-chat.svg" 
+                    alt="Nova conversa"
+                >
+
+                <img 
+                    src="./assets/icons/more-settings.svg" 
+                    alt="Mais opções"
+                >
+
+            </nav>
+
+
+            <!-- Pesquisa -->
+            <form action="">
+
+                <input 
+                    type="text" 
+                    placeholder="Pesquisar ou começar uma nova conversa"
+                >
+
+
+                <!-- Filtros -->
+                <nav class="filtros">
+
+                    <button type="button" class="selecionado">
+                        Tudo
+                    </button>
+
+                    <button type="button">
+                        Não lidas
+                    </button>
+
+                    <button type="button">
+                        Favoritas
+                    </button>
+
+                    <button type="button">
+                        Grupos
+                    </button>
+
+                </nav>
+
+            </form>
+
+        </section>
+
+
+        <!-- =====================================
+             CONTATOS
+             ===================================== -->
         <section class="contatos">
 
+
+            <!-- Ana Maria -->
+            <article class="contato">
+
+                <img 
+                    src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                    alt="Ana Maria"
+                >
+
+                <section>
+                    <h3>Ana Maria</h3>
+                    <p>Oi! Estou pensando em viajar esse fim de semana...</p>
+                </section>
+
+                <span>14:35</span>
+
+                <strong>4</strong>
+
+            </article>
+
+
+            <!-- Jane Smith -->
+            <article class="contato">
+
+                <img 
+                    src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                    alt="Jane Smith"
+                >
+
+                <section>
+                    <h3>Jane Smith</h3>
+                    <p>Sim, ficaram muito bons!</p>
+                </section>
+
+                <span>09:15</span>
+
+                <strong>4</strong>
+
+            </article>
+
+
+            <!-- Mark Johnson -->
+            <article class="contato">
+
+                <img 
+                    src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                    alt="Mark Johnson"
+                >
+
+                <section>
+                    <h3>Mark Johnson</h3>
+                    <p>Sim, estamos fazendo um bom progresso...</p>
+                </section>
+
+                <span>13:15</span>
+
+                <strong>4</strong>
+
+            </article>
+
+
+            <!-- Sarah Lee -->
+            <article class="contato">
+
+                <img 
+                    src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                    alt="Sarah Lee"
+                >
+
+                <section>
+                    <h3>Sarah Lee</h3>
+                    <p>Tenho trabalhado bastante, mas está tudo bem.</p>
+                </section>
+
+                <span>10:15</span>
+
+                <strong>4</strong>
+
+            </article>
+
+
+            <!-- John Doe -->
+            <article class="contato">
+
+                <img 
+                    src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                    alt="John Doe"
+                >
+
+                <section>
+                    <h3>John Doe</h3>
+                    <p>Acho que você vai gostar!</p>
+                </section>
+
+                <span>11:10</span>
+
+                <strong>4</strong>
+
+            </article>
+
+
+            <!-- Julia Smith -->
+            <article class="contato">
+
+                <img 
+                    src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                    alt="Julia Smith"
+                >
+
+                <section>
+                    <h3>Julia Smith</h3>
+                    <p>Todos estão trabalhando bastante hoje.</p>
+                </section>
+
+                <span>12:15</span>
+
+                <strong>4</strong>
+
+            </article>
+
+
+            <!-- Max Kellerman -->
+            <article class="contato">
+
+                <img 
+                    src="./assets/imgs/Red_Ferrari_Roma.jpg" 
+                    alt="Max Kellerman"
+                >
+
+                <section>
+                    <h3>Max Kellerman</h3>
+                    <p>Bom trabalho, fico feliz em ver vocês...</p>
+                </section>
+
+                <span>13:10</span>
+
+                <strong>3</strong>
+
+            </article>
+
         </section>
+
     </section>
+
+
+    <!-- =========================================
+         ÁREA DA CONVERSA
+         ========================================= -->
     <main class="teladeconversa">
 
+
+        <!-- =====================================
+             MENSAGENS
+             ===================================== -->
+        <section class="mensagens">
+
+
+            <!-- Mensagem enviada -->
+            <article class="mensagem enviada">
+
+                <p>
+                    Hey Sarah, como estão as coisas?
+                </p>
+
+                <span>
+                    10:00
+                </span>
+
+            </article>
+
+
+            <!-- Mensagem recebida -->
+            <article class="mensagem recebida">
+
+                <p>
+                    Ei! Tudo bem por aqui e contigo?
+                </p>
+
+                <span>
+                    10:05
+                </span>
+
+            </article>
+
+
+            <!-- Mensagem enviada -->
+            <article class="mensagem enviada">
+
+                <p>
+                    Estou bem também! O que tem feito ultimamente?
+                </p>
+
+                <span>
+                    10:10
+                </span>
+
+            </article>
+
+
+            <!-- Mensagem recebida -->
+            <article class="mensagem recebida">
+
+                <p>
+                    Tenho trabalhado bastante, mas está tudo bem. E você?
+                </p>
+
+                <span>
+                    10:15
+                </span>
+
+            </article>
+
+        </section>
+
+
+        <!-- =====================================
+             CAMPO PARA DIGITAR
+             ===================================== -->
+        <form class="campo-mensagem">
+
+            <button type="button">
+                +
+            </button>
+
+            <input 
+                type="text" 
+                placeholder="Digite uma mensagem"
+            >
+
+            <button type="submit">
+                ➤
+            </button>
+
+        </form>
+
     </main>
+
 </body>
 </html>
